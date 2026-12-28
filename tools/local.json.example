@@ -1,0 +1,5 @@
+{
+  "device": "GERAETE-ID aus: xcrun devicectl list devices --json-output -",
+  "team": "TEAM-ID aus dem Apple-Developer-Konto",
+  "bundle": "de.deinname.watchytext"
+}

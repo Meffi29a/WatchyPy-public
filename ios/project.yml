@@ -1,0 +1,33 @@
+name: WatchyText
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    # eigene ID beim Bauen mitgeben: xcodebuild ... APP_BUNDLE_ID=de.deinname.watchytext
+    APP_BUNDLE_ID: com.example.watchytext
+targets:
+  WatchyText:
+    type: application
+    platform: iOS
+    sources:
+      - path: WatchyText
+        excludes: ["*.example"]
+    info:
+      path: WatchyText/Info.plist
+      properties:
+        CFBundleDisplayName: Watchy
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSBluetoothAlwaysUsageDescription: Die App koppelt sich mit deiner Watchy und gleicht Uhrzeit, Termine und Wetter ab.
+        NSCalendarsFullAccessUsageDescription: Die App sendet deine naechsten Termine an die Watchy.
+        NSLocationWhenInUseUsageDescription: Der Standort wird fuer das Wetter auf der Watchy verwendet.
+        UIBackgroundModes: [bluetooth-central, fetch]
+        BGTaskSchedulerPermittedIdentifiers: ["$(PRODUCT_BUNDLE_IDENTIFIER).weather"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID)
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

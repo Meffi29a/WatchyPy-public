@@ -1,0 +1,30 @@
+# Zugangsdaten
+secrets.py
+
+# Python / Tools
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+._*
+
+# Firmware-Downloads
+*.bin
+!icons.bin
+
+# iOS-App
+ios/WatchyText/Secrets.swift
+ios/build/
+ios/*.xcodeproj/xcuserdata/
+*.xcuserstate
+ios/*.xcodeproj/
+ios/WatchyText/Info.plist
+tools/kaefer.txt
+tools/icons-preview.png
+ios/build-sim/
+
+# Persoenliches (bleibt lokal)
+CLAUDE.local.md
+tools/local.json
